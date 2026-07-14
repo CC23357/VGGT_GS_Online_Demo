@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+*.so
+
+results/
+outputs/
+exports/
+vggt_gs_stream/
+*.pt
+*.pth
+*.ckpt
+*.npz
+
+.DS_Store
+.idea/
+.vscode/
+
